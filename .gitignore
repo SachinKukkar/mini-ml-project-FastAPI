@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Model artifacts (optional)
+*.joblib
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
